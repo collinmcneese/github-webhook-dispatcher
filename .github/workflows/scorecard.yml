@@ -67,6 +67,6 @@ jobs:
 
       # Upload the results to GitHub's code scanning dashboard.
       - name: "Upload to code-scanning"
-        uses: github/codeql-action/upload-sarif@7bac640ac6f64ac363059485c29a32930e1abf66 # v3.30.8
+        uses: github/codeql-action/upload-sarif@ae92842b0e1a71cb1096410484456aebdbfe6541 # v3.30.8
         with:
           sarif_file: results.sarif
